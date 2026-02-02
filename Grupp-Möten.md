@@ -10,7 +10,7 @@
 
 
 ## Måndags Möte 2/2
-> * Första Måndagsmötet.
+> Första Måndagsmötet.
 > * Distribuerat uppgifter till alla närvarande.
 > * Mergat saker till main-branchen.
 > * Diskuterat vad vi har kvar att göra i projektet.
