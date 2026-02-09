@@ -21,3 +21,11 @@
 > * Konstantinos har jobbat på en del features det är inte mergat ännu. Så vi behöver gå igenom det och merga det till main. Börja med första kommitten 
 > * CSS filen börjar bli väldig stor och svår att maintain:a vi måste dela upp det och fixa det snart.
 > * Offline läge features har vi något fungerande, nästa veckas fokus blir för Offline funktionalitet.
+
+## Måndags Möte 9/2
+> Andra Måndagsmötet
+> * Vi diskuterade vad veckans fokus bör vara och kom fram till att fokusera på att bli klar med förra veckans uppgifter om man inte känner sig klar. För de som var klara skulle påbörja offline funktionalitet och finslipning.
+> * Vi kom överens om att style.css filen börjar bli svår att hantera så ett task skapades för den som folk kan ta när de kan.
+> * Mergning pågår av Konstantinos branches in till main.
+> * Skapade nya tasks och uppdaterade redan existerande issues.
+> * Distribuerade tasks och såg till att alla i mötet har att göra i veckan.
