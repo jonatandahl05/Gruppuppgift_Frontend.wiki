@@ -29,3 +29,20 @@
 > * Mergning pågår av Konstantinos branches in till main.
 > * Skapade nya tasks och uppdaterade redan existerande issues.
 > * Distribuerade tasks och såg till att alla i mötet har att göra i veckan.
+
+## Fredags möte 13/2
+> Tredje Fredagsmötet
+> * Kostas, Rasha, Felix 
+> * Lagt till en sak i backlogg och tittat på Rashas senaste push tillsammans som Jonathan I håller på att merga.
+
+## Måndags möte 16/2
+> Tredje Måndagsmötet
+> * Jonathan I har gjort en separat branch för att sammanställa en fungerande version som implementerar Rashas kod in i main. Den branchen har nu blivit mergat in i main.
+> * Ny grundstruktur i projektet SPA.
+> * Införde syntax standard på "branches".
+> * Gick över vad som är gjort och vad som behövs göras. Performance/optimization och ARIA var några av de stora grejerna som behöver ses över.
+> * Tilldelade nya uppgifter till alla närvarande.
+> * Fokus blir på den nya strukturen och "Perfromance".
+> * Konstantinos ska dela upp style.css filen så att den blir lättare att jobba med.
+> * Jonathan I kommer att skapa korresponderande tasks/issues för dem bitar som behövs arbetas på.
+
