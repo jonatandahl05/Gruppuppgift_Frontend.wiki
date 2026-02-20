@@ -46,3 +46,14 @@
 > * Konstantinos ska dela upp style.css filen så att den blir lättare att jobba med.
 > * Jonathan I kommer att skapa korresponderande tasks/issues för dem bitar som behövs arbetas på.
 
+## Fredags möte 20/2
+> Fjärde Fredagsmötet
+> * style.css has blivit uppdelat och lättare att hantera.
+> * Featured sidan är optimiserad till att ladda in första gången och sedan används via cachen efter.
+> * Skapade nya tasks/issues
+> * Gick över de krav som vi har kvar: Det känns inte som att det är särskilt mycket kvar.
+> * Tilldelade uppgifter till alla deltagande i mötet.
+> * Navigeringen vill vi förbättra.
+> * Vidare optimisering, speciellt för mobil vill vi införa.
+> * Tester ska utföras också.
+
