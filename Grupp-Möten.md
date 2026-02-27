@@ -57,3 +57,18 @@
 > * Vidare optimisering, speciellt för mobil vill vi införa.
 > * Tester ska utföras också.
 
+## Måndagsmöte 23/2
+> Femte Måndagsmötet
+> * Vi gått igenom vad som är kvar att göra.
+> * Folk har redan uppgifter utdelade och de ska fortsätta med dem under veckan.
+> * Vi är nära på att bli klara med uppgiften.
+> * Förberett inför morgondagens boiler room möte.
+
+## Fredagsmöte 27/2
+> Femte Fredagsmöte
+> * Vi mistänker problem med Service-Workern. Att den behåller en tidigare version av projektet när vi bytar branch.
+> * Åvanstående problem kan fixas med #issue60_Gruppering_Fetchning
+> * Vi behöver lägga till en sista 3:e detalj på korten.
+> * Merga Konstantinos Pull Requests in till main.
+> * Jonathan håller på med en stor refaktorering av projektet för att ta bort eventuella problem och dubbel kod.
+> * Om allt åvanstående är implementerat så är vi i princip klara med uppgiftens krav och kan lämna in.
