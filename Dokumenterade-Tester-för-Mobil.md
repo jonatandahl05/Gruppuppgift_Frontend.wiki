@@ -1,7 +1,7 @@
 ## Android Tester
-> Enhet: Huawei Mate 20 Pro
-> OS: Android 11 med EMUI 12
-> Webbläsare: Chrome
+> - Enhet: Huawei Mate 20 Pro
+> - OS: Android 11 med EMUI 12
+> - Webbläsare: Chrome
 
 ### Rsultat & Funktioner
 * Appen öppnas korrekt
