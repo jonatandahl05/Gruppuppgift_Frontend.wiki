@@ -29,3 +29,5 @@ Senast testad: 1/3-2026
 * Layout fungerar i mobilvy
 * Appen kan installeras som PWA
 Offline-banner visas när nätverk stängs av
+
+Senast testad: 1/3-2026
