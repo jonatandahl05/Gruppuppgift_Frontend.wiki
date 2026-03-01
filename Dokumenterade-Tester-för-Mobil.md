@@ -14,9 +14,8 @@
 Offline-banner visas när nätverk stängs av
 
 ### Resultat & Slutsats
-Godkänd som PWA och för Mobil
-Senast testad: 1/3-2026
-Noterade Problem: Man kan inte trycka till vänster när man är längst till väntster samma med höger
+* Godkänd som PWA och för Mobil
+* Senast testad: 1/3-2026
 
 ## IOS Tester
 > - Enhet: Iphone 14 Pro
@@ -34,6 +33,5 @@ Noterade Problem: Man kan inte trycka till vänster när man är längst till v�
 Offline-banner visas när nätverk stängs av
 
 ### Resultat & Slutsats
-Godkänd som PWA och för Mobil
-Senast testad: 1/3-2026
-Noterade Problem: Man kan inte trycka till vänster när man är längst till väntster samma med höger
+* Godkänd som PWA och för Mobil
+* Senast testad: 1/3-2026
